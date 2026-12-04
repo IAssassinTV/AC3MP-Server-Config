@@ -5,7 +5,7 @@
         <Playlist BeginnerPlaylist="4" BeginnerGamemode="1" DownloadContentDlcId="2" />
         <Statistics FriendsLeagueCachetimeout="600" LeaderboardsCachetimeout="600" MinLevelForRatioLeaderboards="10" />
         <Reservation ReservationPendingTime="15" SearchAddingSlots="0" ACKWaitingTime="3" AcceptWaitingTime="5" />
-        <Group GroupSizeMax="4" WaitTimeToReceiveInvite="10" SecuritySlotAddedForGroupSearch="0" MaxGroupBySession="4" P2PSessionActive="true" />
+        <Group GroupSizeMax="8" WaitTimeToReceiveInvite="10" SecuritySlotAddedForGroupSearch="0" MaxGroupBySession="4" P2PSessionActive="true" />
         <TeamDisband AddedSlotToBegin="2" ValidationMBTime="10" SizeToStartTeamMode="4" />
         <Blacklist>
             <Param maxsize="10" />
